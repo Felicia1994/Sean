@@ -1,6 +1,7 @@
 import re
 import csv
 import json
+from html import escape
 
 tgt_filename = "people_page.html"
 with open(tgt_filename, "w") as tgt_file:
@@ -64,6 +65,24 @@ open_positions_html = """
                     <div class="service-content">
                       <!-- <div id="expand-open-positions" style="display: none;"> -->
                       <div id="expand-open-positions" class="people-copy">
+                        <p><b>Postdoctoral research associate:</b></p>
+                        <p>
+                          We are seeking a full-time postdoctoral researcher at RPI to study
+                          open quantum systems and network dynamics, including entanglement,
+                          synchronization, and percolation. The work combines theoretical and
+                          computational modeling with experiments on RPI's IBM quantum processor
+                          and simulations using AiMOS and Empire AI.
+                        </p>
+                        <p>
+                          Applicants should have a Ph.D. in physics or a related field and experience
+                          in quantum information, network dynamics, or statistical physics.
+                          Experience with Qiskit and numerical simulation is strongly preferred.
+                        </p>
+                        <p>
+                          To apply, email <a href="mailto:xmenggroup@gmail.com">xmenggroup@gmail.com</a>
+                          with a CV, contact details for two references, and a brief overview
+                          of your research background and interests.
+                        </p>
                         <p><b>Undergraduate students:</b></p>
                         <p>
                           RPI undergraduates who are interested in earning credits
@@ -326,9 +345,10 @@ collaborators_html = """
 collaborators = people["collaborators"]
 
 for collaborator in collaborators:
+    alt = ' alt="{}"'.format(escape(collaborator["name"], quote=True)) if collaborator.get("name") else ""
     collaborators_html += """
-              <img src="img/logos/{}" style="width: 18%; height: 18%; margin: auto;">
-  """.format(collaborator["picture"])
+              <img src="img/logos/{}"{} style="width: 18%; height: 18%; margin: auto;">
+  """.format(collaborator["picture"], alt)
 
 collaborators_html += """
             </div>

@@ -121,6 +121,10 @@
         {
             "name": "",
             "picture": "oxford.jpg"
+        },
+        {
+            "name": "University of Chicago",
+            "picture": "uchicago.png"
         }
     ]
 }
