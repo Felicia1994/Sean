@@ -222,6 +222,27 @@ index_html += """
         </div>
 """
 
+index_html += """
+        <div class="col-sm-12" id="support">
+          <div class="box-shadow-full">
+            <div class="support-logos" role="group" aria-label="Research support">
+              <a href="https://www.bnl.gov/quantumcenter/" target="_blank" rel="noopener noreferrer">
+                <img src="img/logos/c2qa.png" alt="Co-design Center for Quantum Advantage (C2QA)">
+              </a>
+              <a href="https://www.ibm.com/" target="_blank" rel="noopener noreferrer">
+                <img src="img/logos/ibm.png" alt="IBM">
+              </a>
+              <a href="https://www.nitmb.org/" target="_blank" rel="noopener noreferrer">
+                <img src="img/logos/nitmb.svg" alt="NSF-Simons National Institute for Theory and Mathematics in Biology (NITMB)">
+              </a>
+              <a href="https://www.templeton.org/" target="_blank" rel="noopener noreferrer">
+                <img src="img/logos/templeton.png" alt="John Templeton Foundation">
+              </a>
+            </div>
+          </div>
+        </div>
+"""
+
 with open(tgt_filename, "a") as tgt_file:
     tgt_file.write(index_html)
 

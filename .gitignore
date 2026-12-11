@@ -2,3 +2,5 @@
 __pycache__
 test.py
 .venv/
+# Local originals and backups must not be committed.
+/.local-backups/

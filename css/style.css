@@ -710,7 +710,7 @@ a:hover {
 .service-box {
   background-color: var(--background);
   padding: 2.5rem 1.3rem;
-  border-radius: 1rem;
+  border-radius: 0;
   margin-bottom: 3rem;
 }
 
@@ -1309,6 +1309,34 @@ horizontal-padding {
   aspect-ratio: 16 / 9;
   object-fit: cover;
   object-position: center;
+}
+
+.support-logos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: center;
+}
+
+.support-logos a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.support-logos img {
+  display: block;
+  width: 100%;
+  max-width: 210px;
+  height: 96px;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .support-logos {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 
 /* myclick:hover {
