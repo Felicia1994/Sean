@@ -1333,3 +1333,51 @@ horizontal-padding {
   --serif-font:'Times New Roman';
   --sans-serif-font:'Verdana',serif;  
 }
+
+/* Mobile typography and spacing, shared by all generated pages. */
+@media (max-width: 767.98px) {
+  html {
+    font-size: 93.75%;
+  }
+
+  .title-a {
+    font-size: 2rem;
+  }
+
+  .title-left {
+    font-size: 1.6rem;
+  }
+
+  .service-box .s-title {
+    font-size: 1.25rem;
+  }
+
+  section {
+    overflow-wrap: anywhere;
+  }
+
+  section :is(p, li, h1, h2, h3, h4, h5, h6),
+  .people-copy,
+  .people-description {
+    text-align: left;
+  }
+
+  section .text-center {
+    text-align: left !important;
+  }
+
+  .line-mf {
+    margin-left: 0;
+  }
+
+  narrow-padding,
+  wide-padding,
+  horizontal-padding {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+
+  .navbar-b .navbar-toggler span {
+    background-color: var(--darker);
+  }
+}
