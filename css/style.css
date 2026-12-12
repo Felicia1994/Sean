@@ -145,7 +145,7 @@ a:hover {
 /*--/ Title A /--*/
 
 .title-box {
-  margin-bottom: 4rem;
+  margin-bottom: calc(4rem * var(--block-spacing));
 }
 
 .title-a {
@@ -168,7 +168,7 @@ a:hover {
 /*--/ Title Left /--*/
 
 .title-box-2 {
-  margin-bottom: 3rem;
+  margin-bottom: calc(3rem * var(--block-spacing));
 }
 
 .title-left {
@@ -192,10 +192,10 @@ a:hover {
 }
 
 .box-shadow-full {
-  padding: 3rem 1.25rem;
+  padding: calc(3rem * var(--block-spacing)) 1.25rem;
   position: relative;
   background-color: var(--background);
-  margin-bottom: 3rem;
+  margin-bottom: calc(3rem * var(--block-spacing));
   z-index: 2;
   box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.06), 0 2px 5px 0 rgba(0, 0, 0, 0.2);
 }
@@ -675,8 +675,8 @@ a:hover {
 ======================================*/
 
 .about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
+  padding-top: calc(4rem * var(--block-spacing));
+  padding-bottom: calc(4rem * var(--block-spacing));
 }
 
 .about-mf .about-img {
@@ -709,9 +709,9 @@ a:hover {
 
 .service-box {
   background-color: var(--background);
-  padding: 2.5rem 1.3rem;
+  padding: calc(2.5rem * var(--block-spacing)) 1.3rem;
   border-radius: 0;
-  margin-bottom: 3rem;
+  margin-bottom: calc(3rem * var(--block-spacing));
 }
 
 .service-box:hover .ico-circle {
@@ -1204,7 +1204,7 @@ footer .credits a {
 
 @media (min-width: 768px) {
   .box-shadow-full {
-    padding: 3rem;
+    padding: calc(3rem * var(--block-spacing)) 3rem;
   }
 
   .navbar-b.navbar-trans .nav-item,
@@ -1322,6 +1322,9 @@ horizontal-padding {
 }
 
 :root {
+  /* Vertical block padding and gaps: 1 = original, 0.6 = compact. */
+  --block-spacing: 0.6;
+
   --darker: #ab2328;
   --lighter: #fff;
   --background: #fff;
