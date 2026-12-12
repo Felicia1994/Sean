@@ -71,8 +71,7 @@
 	/*--/ End Scrolling nav /--*/
 
 	/*--/ Navbar Menu Reduce /--*/
-	$(window).trigger('scroll');
-	$(window).on('scroll', function () {
+	$(window).on('scroll load pageshow', function () {
 		var pixels = 50; 
 		var top = 1200;
 		if ($(window).scrollTop() > pixels) {
@@ -87,7 +86,7 @@
 		} else {
 			$('.scrolltop-mf').fadeOut(1000, "easeInOutExpo");
 		}
-	});
+	}).trigger('scroll');
 
 	/*--/ Star Typed /--*/
 	if ($('.text-slider').length == 1) {
