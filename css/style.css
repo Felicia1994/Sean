@@ -1372,13 +1372,14 @@ horizontal-padding {
     font-size: 1.25rem;
   }
 
-  /* Pictures use 60% of their previous width; logos keep their sizing. */
+  /* Pictures and the RPI logo use 60% width; other logos keep their sizing. */
   .about-img {
     width: fit-content;
     max-width: 100%;
   }
 
   .about-img > img:not([src^="img/logos/"]),
+  .about-img > img[src="img/logos/rpi.png"],
   .about-img > video {
     width: 60%;
     height: auto;
@@ -1390,6 +1391,16 @@ horizontal-padding {
 
   .slideshow-container {
     width: 60%;
+  }
+
+  .slideshow-container .prev {
+    right: 100%;
+  }
+
+  .slideshow-container .next {
+    /* Clear the image's existing 10px left margin. */
+    left: calc(100% + 10px);
+    right: auto;
   }
 
   #publications .about-img {
