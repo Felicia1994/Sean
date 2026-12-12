@@ -71,7 +71,7 @@
 	/*--/ End Scrolling nav /--*/
 
 	/*--/ Navbar Menu Reduce /--*/
-	$(window).on('scroll load pageshow', function () {
+	$(window).on('scroll', function () {
 		var pixels = 50; 
 		var top = 1200;
 		if ($(window).scrollTop() > pixels) {
