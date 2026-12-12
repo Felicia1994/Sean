@@ -676,7 +676,7 @@ a:hover {
 
 .about-mf .box-shadow-full {
   padding-top: calc(4rem * var(--block-spacing));
-  padding-bottom: calc(4rem * var(--block-spacing));
+  padding-bottom: calc(2rem * var(--block-spacing));
 }
 
 .about-mf .about-img {
@@ -709,7 +709,7 @@ a:hover {
 
 .service-box {
   background-color: var(--background);
-  padding: calc(2.5rem * var(--block-spacing)) 1.3rem;
+  padding: calc(2.5rem * var(--block-spacing)) 1.3rem calc(1.25rem * var(--block-spacing));
   border-radius: 0;
   margin-bottom: calc(3rem * var(--block-spacing));
 }
@@ -1391,16 +1391,6 @@ horizontal-padding {
 
   .slideshow-container {
     width: 60%;
-  }
-
-  .slideshow-container .prev {
-    right: 100%;
-  }
-
-  .slideshow-container .next {
-    /* Clear the image's existing 10px left margin. */
-    left: calc(100% + 10px);
-    right: auto;
   }
 
   #publications .about-img {

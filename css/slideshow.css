@@ -27,9 +27,15 @@
   user-select: none;
 }
 
-/* Position the "next button" to the right */
+/* Keep the buttons outside the slide. */
+.prev {
+  right: 100%;
+}
+
 .next {
-  right: 0;
+  /* Clear the image's existing 10px left margin. */
+  left: calc(100% + 10px);
+  right: auto;
   border-radius: 3px 0 0 3px;
 }
 
