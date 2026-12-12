@@ -1355,6 +1355,26 @@ horizontal-padding {
     font-size: 1.25rem;
   }
 
+  /* Pictures use 60% of their previous width; logos keep their sizing. */
+  .about-img {
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  .about-img > img:not([src^="img/logos/"]),
+  .about-img > video {
+    width: 60%;
+    height: auto;
+  }
+
+  .about-img:has(.slideshow-container) {
+    width: 100%;
+  }
+
+  .slideshow-container {
+    width: 60%;
+  }
+
   section {
     overflow-wrap: anywhere;
   }
