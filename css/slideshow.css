@@ -16,9 +16,8 @@
 .prev, .next {
   cursor: pointer;
   position: absolute;
-  top: 50%;
+  bottom: 0;
   width: auto;
-  margin-top: -22px;
   padding: 16px;
   color: white;
   font-weight: bold;

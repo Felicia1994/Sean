@@ -1344,7 +1344,24 @@ horizontal-padding {
   }
 
   .title-a {
-    font-size: 2rem;
+    font-size: 1.2rem;
+  }
+
+  .title-box .socials {
+    font-size: 0.75rem;
+    padding: 0.9rem 0;
+  }
+
+  .title-box .socials .ico-circle {
+    width: 24px;
+    height: 24px;
+    font-size: 1.02rem;
+    margin-right: 9px;
+    box-shadow: 0 0 0 1.8px var(--darker);
+  }
+
+  .title-box .socials .ico-circle:hover {
+    box-shadow: 0 0 0 1.8px var(--lighter);
   }
 
   .title-left {
@@ -1373,6 +1390,10 @@ horizontal-padding {
 
   .slideshow-container {
     width: 60%;
+  }
+
+  #publications .about-img {
+    margin-bottom: 1rem;
   }
 
   section {
