@@ -76,7 +76,7 @@ for research in researches:
     index_html += """
                         <div class="mySlides">
                           <a href='research_page.html#research-{}'>
-                            <video autoplay muted loop style="width: 100%;">
+                            <video autoplay muted loop playsinline style="width: 100%;">
                               <source src="img/research/{}" type="video/mp4">
                               Your browser does not support the video tag.                    
                             </video>
@@ -226,7 +226,10 @@ index_html += """
         <div class="col-sm-12" id="support">
           <div class="box-shadow-full">
             <div class="row" role="group" aria-label="Research support">
-              <img src="img/logos/c2qa.png" alt="Co-design Center for Quantum Advantage (C2QA)" style="width: 18%; height: 18%; margin: auto;">
+              <figure style="width: 18%; margin: auto; text-align: center;">
+                <img src="img/logos/c2qa.png" alt="Co-design Center for Quantum Advantage (C2QA)" width="388" height="130" style="display: block; width: 100%; height: auto;">
+                <img src="img/logos/doe.png" alt="U.S. Department of Energy (DOE)" width="500" height="122" style="display: block; width: 80%; height: auto; margin: 0.35rem auto 0;">
+              </figure>
               <img src="img/logos/ibm-quantum.png" alt="IBM Quantum" width="438" height="81" style="width: 18%; height: auto; margin: auto; filter: brightness(0);">
               <figure style="width: 18%; margin: auto; text-align: center;">
                 <img src="img/logos/nitmb.webp" alt="National Institute for Theory and Mathematics in Biology (NITMB)" width="192" height="195" style="width: 60%; max-width: 88px; height: auto;">
