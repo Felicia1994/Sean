@@ -79,7 +79,7 @@ open_positions_html = """
                           Experience with Qiskit and numerical simulation is strongly preferred.
                         </p>
                         <p>
-                          To apply, email <a href="mailto:xmenggroup@gmail.com">xmenggroup at gmail.com</a>
+                          To apply, email xmenggroup at gmail.com
                           with a CV, contact details for two references, and a brief overview
                           of your research background and interests.
                         </p>
